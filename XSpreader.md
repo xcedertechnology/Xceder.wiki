@@ -1,0 +1,1 @@
+A spread is the difference between the bid and the ask price of a security or asset. Here get the a tutorial http://www.investopedia.com/terms/s/spread.asp
