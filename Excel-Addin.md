@@ -1,0 +1,1 @@
+Xceder Excel Addin will provide a set of functions to Excel. So you can use them in the worksheet cell formula. 
