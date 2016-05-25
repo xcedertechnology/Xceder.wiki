@@ -24,6 +24,8 @@ monitor the specified counter price with the specified side and field, such as B
 
 `_submitOrder(provider, orderType, side, symbol, price, qty, currency, stopPrice, tradeAccount, tag, closePosition)`
 
+submit the order to the specified provider
+
 * **provider**: specify the target provider for this order
 * **orderType**: order's type, LIMIT/STOP
 * **side**: side name, BUY/SELL
@@ -86,6 +88,7 @@ list price fields
 list order fields
 
 `_orderStatisticAttributes()`
+
 list order statistic attributes
 
 `_orderTypes()`
