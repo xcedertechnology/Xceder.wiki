@@ -7,11 +7,91 @@ Xceder's functions all start with '\_'. In Excel function input bar, after type 
 ![](https://raw.githubusercontent.com/DT-Workshop/Xceder/master/images/function%20list.png)
 
 There are 4 types functions, order action, order information, price & utilities.
+
 ### Price
-_price()
+
+`_price(field, ordinal, provider, symbol, side)`
+
+monitor the specified counter price with the specified side and field, such as BID/ASK. The field should be the one in the return of _priceFields()
+
+* **field**: specify the price field to be returned. blank, means to return all fields as array
+* **ordinal**: start from 1st (best) price. For BID, best means the highest price, For ASK, best means the lowest price. When it is 0, means subscribe all the position price updates
+* **provider**: specify  which provider the price is from
+* **symbol**: counter's symbol string, the counter's tenor will be like USD/INR.1M or USD/INR.20160101
+* **side**: side name, BID or ASK
 
 ### Order Action
+
+`_submitOrder(provider, orderType, side, symbol, price, qty, currency, stopPrice, tradeAccount, tag, closePosition)`
+
+* **provider**: specify the target provider for this order
+* **orderType**: order's type, LIMIT/STOP
+* **side**: side name, BUY/SELL
+* **symbol**: counter's symbol string, the counter's tenor will be like USD/INR.1M or USD/INR.20160101            
+* **price**: order's limit price, it is only for limit order
+* **qty**: order's quantity
+* **currency**: order's currency
+* **stopPrice**: order's stop price, it is only for the stop order
+* **tradeAccount**: order trading account from the provider, blank means to use the default account
+* **tag**: tag the order, so can group them for statistic
+* **closePosition**: (optional) close position flag, needed for options, default is false
+
+`_replaceOrder(orderID,qty,price,stopPrice)`
+
+replace the submitted order with the new qty and price to the specified provider, if the qty is 0, means to withdraw the order
+           
+* **orderID**: target order's ID to be replaced
+* **qty**: order's new quantity
+* **price**: order's new price
+* **stopPrice**: order's new stop price
+
+`_withdraw(orderNoOrGroupTag)`
+
+withdraw the specified one or group of orders"
+
+* **orderNoOrGroupTag**: order's ID or group tag. if it is blank, withdraw all queueing orders
+ 
+`_trade(object[] orderInfo)`
+
+auto monitor the submitted order, if it is different from the parameters provided, replace/withdraw the previous submitted order with the new parameters. when qty or price is 0, will withdraw the order
+
+* **orderInfo**: specify the order's information as array of [provider,orderType,symbol,limit price,qty,currency,stopPrice,tradeAccount,tag(optional),closePosition(optional)]
+
 ### Order Information
 
+`_order(field,ordinal)`
+
+monitor order updates 
+            
+* **field**: order field to be returned. blank, means to return all fields as array
+* **ordinal**: ordinal for the order within the specified conditions, such as provider,symbol... 1 means the first order in the list. negative number will count the order from the end, -1 means the last order
+* **fieldFilters**: specify order fields name to filter the orders. If it is empty, means return all the submitted orders            
+* **fieldValues**: specify order fields value to filter the orders. The sequence must be same as the fieldFilters parameter
+
+`_orderStatistic(attribute,fieldFilters,fieldValues)`
+
+monitor order statistic for those orders match all the specified criteria
+
+* **attribute**: statistic attribute to be returned. blank, means to return all attributes as array
+* **fieldFilters**: specify order fields name to filter the orders. If it is empty, means return all the submitted orders
+* **fieldValues**: specify order fields value to filter the orders. The sequence must be same as the fieldFilters parameter
+
 ### Utilities
-_priceFields()
+`_priceFields()`
+
+list price fields
+
+`_orderFields()`
+
+list order fields
+
+`_orderStatisticAttributes()`
+list order statistic attributes
+
+`_orderTypes()`
+
+list order types
+
+`_sides()`
+
+list the side names
