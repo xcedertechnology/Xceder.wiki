@@ -8,3 +8,7 @@ of all their active orders in the event of a failure. TT also allows price messa
 * Forward Exchange Contract http://www.investopedia.com/terms/f/forward-exchange-contract.asp
 
   A forward exchange contract is a special type of foreign currency transaction. Forward contracts are agreements between two parties to exchange two designated currencies at a specific time in the future. These contracts always take place on a date after the date that the spot contract settles, and are used to protect the buyer from fluctuations in currency prices
+
+* Foreign Exchange Contract (Forex) https://en.wikipedia.org/wiki/History_of_banking#Foreign_exchange_contracts
+  
+  Commitment to buy or sell a specified amount of foreign currency on a fixed date and rate of exchange. Such contracts are used usually by importers as a hedge against exchange rate fluctuations.
