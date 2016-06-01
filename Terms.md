@@ -11,4 +11,4 @@ of all their active orders in the event of a failure. TT also allows price messa
 
 * Foreign Exchange Contract (Forex) https://en.wikipedia.org/wiki/History_of_banking#Foreign_exchange_contracts
   
-  Commitment to buy or sell a specified amount of foreign currency on a fixed date and rate of exchange. Such contracts are used usually by importers as a hedge against exchange rate fluctuations.
+  The foreign exchange market (forex, FX, or currency market) is a global decentralized market for the trading of currencies
