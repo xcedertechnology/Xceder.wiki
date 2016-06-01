@@ -4,3 +4,7 @@
 of all their active orders in the event of a failure. TT also allows price message as well as order updates
 
   FIA recommends it for risk management https://fia.org/sites/default/files/content_attachments/FIA-Drop_Copy_0.pdf
+
+* Forward Exchange Contract http://www.investopedia.com/terms/f/forward-exchange-contract.asp
+
+  A forward exchange contract is a special type of foreign currency transaction. Forward contracts are agreements between two parties to exchange two designated currencies at a specific time in the future. These contracts always take place on a date after the date that the spot contract settles, and are used to protect the buyer from fluctuations in currency prices
