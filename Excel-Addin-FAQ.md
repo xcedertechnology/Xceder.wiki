@@ -8,7 +8,7 @@ check here http://www.planatechsolutions.com/xllplus-online/start_mt_demo_backgr
 check here https://fastexcel.wordpress.com/2014/12/13/calling-xlamxllautomation-udfs-from-vba-evaluate-run-or-reference/ for the performance comparision
 
 ## _trade() need parameter array, how to call it in VBA?
-The following is how to call _trade() in VBA. But in the current version, it will return the error, because _trade() function need be invoked from the Excel cell in order to store the submitted order No. Then, it can monitor the order status change and apply the replacement accordingly
+The following is how to call _trade() in VBA. But in the current version, it will return the error, because _trade() function need be invoked from the Excel cell in order to store the submitted order No. Then, it can monitor the order status change and submit the replace/cancel requests accordingly
 
     Sub testArray()
         Dim arrayParam As Variant
