@@ -49,7 +49,7 @@ replace the submitted order with the new qty and price to the specified provider
 
 `_withdraw(orderNoOrGroupTag)`
 
-withdraw the specified one or group of orders"
+withdraw the specified one or group of orders
 
 * **orderNoOrGroupTag**: order's ID or group tag. if it is blank, withdraw all queueing orders
  
