@@ -98,3 +98,8 @@ list order types
 `_sides()`
 
 list the side names
+
+`_toArray(object[] param1,object[] param2,object[] param3,object[] param4,object[] param5,object[] param6,object[] param7,object[] param8,object[] param9,object[] param10)`
+
+join the parameters into one array
+
