@@ -10,13 +10,16 @@ check here https://fastexcel.wordpress.com/2014/12/13/calling-xlamxllautomation-
 ## _trade() need parameter array, how to call it in VBA?
 The following is how to call _trade() in VBA. But in the current version, it will return the error, because _trade() function need be invoked from the Excel cell in order to store the submitted order No. Then, it can monitor the order status change and submit the replace/cancel requests accordingly
 
+```vba
     Sub testArray()
         Dim arrayParam As Variant
         Dim result As Variant
         arrayParam = Array("CQG", "limit", "C.US.JNKK1617000", 7, -3, Missing, Missing, Missing, "test tag", "sell")
         result = Application.Run("_trade", arrayParam)
     End Sub
+```
 
+```vba
     Sub testRangeParam()
         Dim result As Variant
         Dim rangeParam As Range
@@ -27,6 +30,6 @@ The following is how to call _trade() in VBA. But in the current version, it wil
 
         result = Application.Run("_trade", rangeParam)
     End Sub
-
+```
 
 
