@@ -1,8 +1,8 @@
 ##### Table of Contents  
-[Price](#Price)  
-[Order Action](#Order Action)  
-[Order Information](#Order Information)  
-[Utilities](#Utilities) 
+[Price](#price)  
+[Order Action](#order-action)  
+[Order Information](#order-information)  
+[Utilities](#utilities) 
 
 Xceder Excel Addin will provide a set of functions to Excel. So you can use them in the worksheet cell formula. 
 
