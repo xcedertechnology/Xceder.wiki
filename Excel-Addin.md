@@ -1,10 +1,10 @@
-##### Table of Contents  
-[Price](#price)  
-[Order Action](#order-action)  
-[Order Information](#order-information)  
-[Utilities](#utilities) 
+Xceder Excel Addin will provide a set of functions to Excel. So you can use them in the worksheet cell formula. They are 4 groups
 
-Xceder Excel Addin will provide a set of functions to Excel. So you can use them in the worksheet cell formula. 
+1. [Price](#price)  
+2. [Order Action](#order-action)  
+3. [Order Information](#order-information)  
+4. [Utilities](#utilities) 
+
 
 ![](https://raw.githubusercontent.com/DT-Workshop/Xceder/master/images/function%20demo.png)
 
