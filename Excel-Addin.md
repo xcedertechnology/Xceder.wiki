@@ -1,4 +1,8 @@
-[[_TOC_]]
+##### Table of Contents  
+[Price](#Price)  
+[Order Action](#Order Action)  
+[Order Information](#Order Information)  
+[Utilities](#Utilities) 
 
 Xceder Excel Addin will provide a set of functions to Excel. So you can use them in the worksheet cell formula. 
 
