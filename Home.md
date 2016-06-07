@@ -3,7 +3,7 @@ Xceder is designed for the high frequency and algo trading. It can route the ord
 Xceder has 2 parts, client side UI & server side modules. The speed above we are talking about the server side latency. To benefit from Xceder speed, you need a client side UI or you can connect to Xceder server with your own UI through socket.
 
 ### Excel Addin
-[Excel Addin](Excel Addin/Home) is to link Xceder to Excel. Immediately your favourite Excel will become your powerful trading engine 
+[Excel Addin](Excel Addin) is to link Xceder to Excel. Immediately your favourite Excel will become your powerful trading engine 
 ![](https://raw.githubusercontent.com/DT-Workshop/Xceder/master/images/ribbon.0.9.9.8.png)
 
 ### Xceder UI
