@@ -1,4 +1,4 @@
-## How to call Xceder functions in VBA?
+### How to call Xceder functions in VBA?
 
 * Application.ExecuteExcel4Macro(...)
 * Application.Run(...)
@@ -7,7 +7,19 @@ check here http://www.planatechsolutions.com/xllplus-online/start_mt_demo_backgr
 
 check here https://fastexcel.wordpress.com/2014/12/13/calling-xlamxllautomation-udfs-from-vba-evaluate-run-or-reference/ for the performance comparision
 
-## _trade() need parameter array, how to call it in VBA?
+### What is the purpose of _trade()? What is the difference between _trade() and _submitOrder()?
+_trade() is to combine the _submitOrder(), _replaceOrder(). It will monitor the submitted order status before applying the new parameter (replacement). It uses the _submitOrder() to submit the new order and _replaceOrder() to replace the underlying order.
+
+Its working flow is
+ 
+1. submit 1 order (_submitOrder()) and store the submitted orderNo in the cell
+2. replace/cancel (_replaceOrder()) the submitted order and store the new orderNo in the cell
+3. if the underlying order is in the final stage (REJECTED, FILL, CANCELLED), stop
+
+the step 2 is triggered when the _trade() invoked with the different parameters
+in another words, _trade() will only submit 1 order and keep monitoring its status and apply the new parameter when it is still working order
+
+### _trade() need parameter array, how to call it in VBA?
 The following is how to call _trade() in VBA. But in the current version, it will return the error, because _trade() function need be invoked from the Excel cell in order to store the submitted order No. Then, it can monitor the order status change and submit the replace/cancel requests accordingly
 
 ```vba
