@@ -19,9 +19,16 @@ Its working flow is
 the step 2 is triggered when the _trade() invoked with the different parameters
 in another words, _trade() will only submit 1 order and keep monitoring its status and apply the new parameter when it is still working order
 
-### _trade() cell shows the message, "9478:order is not replacable because it is FILL", what does it mean?
-This is because the underlying order is in the final stage. So _trade() can't replace it anymore. 
+### _trade() cell shows the message, "9478:order is not replaceable because it is FILL", what does it mean?
+This is because the underlying order is in the final stage. So _trade() can't replace it anymore. The message has 2 parts, 
 
+* orderNo
+
+  orderNo is the target order to be replaced
+
+* detail
+
+  The detail reason 
 
 ### _trade() need parameter array, how to call it in VBA?
 The following is how to call _trade() in VBA. But in the current version, it will return the error, because _trade() function need be invoked from the Excel cell in order to store the submitted order No. Then, it can monitor the order status change and submit the replace/cancel requests accordingly
