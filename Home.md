@@ -7,7 +7,7 @@ Xceder has 2 parts, client side UI & server side modules. The speed above we are
 ![](https://raw.githubusercontent.com/DT-Workshop/Xceder/master/images/ribbon.0.9.9.8.png)
 
 ### [Xceder UI](www.xceder.com)
-Xceder will provide the web & mobile Apps(iOS & Android). It is still under development
+Xceder will provide the web (www.xceder.com) & mobile Apps(iOS & Android). It is still under development. 
 
 ### Xceder API
 If you already has your own UI, you can just plugin your platform into Xceder powerful engine through socket. 
