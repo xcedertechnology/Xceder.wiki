@@ -6,7 +6,7 @@ Xceder has 2 parts, client side UI & server side modules. The speed above we are
 [Excel Addin](Excel Addin) is to link Xceder to Excel. Immediately your favourite Excel will become your powerful trading engine 
 ![](https://raw.githubusercontent.com/DT-Workshop/Xceder/master/images/ribbon.0.9.9.8.png)
 
-### Xceder UI
+### [Xceder UI](www.xceder.com)
 Xceder will provide the web & mobile Apps(iOS & Android). It is still under development
 
 ### Xceder API
