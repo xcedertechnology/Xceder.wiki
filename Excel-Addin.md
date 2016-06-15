@@ -67,7 +67,7 @@ auto monitor the submitted order, if it is different from the parameters provide
 
    _When the qty is negative (<0), the side is SELL_
 
-   _When qty or price is 0, it will try to withdraw the submitted order._ 
+   _When the qty is 0, it will try to withdraw the submitted order._ 
 
 * **orderInfo**: specify the order's information as array of [provider,orderType,symbol,limit price,qty,currency,stopPrice,tradeAccount,tag(optional),closePosition(optional)]
 
