@@ -17,21 +17,18 @@ There are 4 types functions, order action, order information, price & utilities.
 ### Price
 
 `_price(field, ordinal, provider, symbol, side)`
-
-monitor the specified counter price with the specified side and field, such as BID/ASK. The field should be the one in the return of _priceFields()
-
 * **field**: specify the price field to be returned. blank, means to return all fields as array
 * **ordinal**: start from 1st (best) price. For BID, best means the highest price, For ASK, best means the lowest price. When it is 0, means subscribe all the position price updates
 * **provider**: specify  which provider the price is from
 * **symbol**: counter's symbol string, the counter's tenor will be like USD/INR.1M or USD/INR.20160101
 * **side**: side name, BID or ASK
 
+monitor the specified counter price with the specified side and field, such as BID/ASK. The field should be the one in the return of _priceFields()
+
+
 ### Order Action
 
 `_submitOrder(provider, orderType, side, symbol, price, qty, currency, stopPrice, tradeAccount, tag, closePosition)`
-
-submit the order to the specified provider
-
 * **provider**: specify the target provider for this order
 * **orderType**: order's type, LIMIT/STOP
 * **side**: side name, BUY/SELL
@@ -44,22 +41,23 @@ submit the order to the specified provider
 * **tag**: tag the order, so can group them for statistic
 * **closePosition**: (optional) close position flag, needed for options, default is false
 
-`_replaceOrder(orderID,qty,price,stopPrice)`
+submit the order to the specified provider
 
-replace the submitted order with the new qty and price to the specified provider, if the qty is 0, means to withdraw the order
-           
+`_replaceOrder(orderID,qty,price,stopPrice)`
 * **orderID**: target order's ID to be replaced
 * **qty**: order's new quantity, it must be >= 0. 
 * **price**: order's new price
 * **stopPrice**: order's new stop price
 
+replace the submitted order with the new qty and price to the specified provider, if the qty is 0, means to withdraw the order
+           
 `_withdraw(orderNoOrGroupTag)`
-
-withdraw the specified one or group of orders
-
 * **orderNoOrGroupTag**: order's ID or group tag. if it is blank, withdraw all queueing orders
  
+withdraw the specified one or group of orders
+
 `_trade(object[] orderInfo)`
+* **orderInfo**: specify the order's information as array of [provider,orderType,symbol,limit price,qty,currency,stopPrice,tradeAccount,tag(optional),closePosition(optional)]
 
 auto monitor the submitted order. If the submitted order is different from the parameters provided, replace/withdraw the previous submitted order with the new parameters.It uses the sign of qty to decide the order side (BUY/SELL). 
 
@@ -69,27 +67,22 @@ auto monitor the submitted order. If the submitted order is different from the p
 
    _When the qty is 0, it will try to withdraw the submitted order._ 
 
-* **orderInfo**: specify the order's information as array of [provider,orderType,symbol,limit price,qty,currency,stopPrice,tradeAccount,tag(optional),closePosition(optional)]
-
-
 ### Order Information
 
 `_order(field,ordinal,fieldFilters,fieldValues)`
-
-monitor order updates 
-            
 * **field**: order field to be returned. blank, means to return all fields as array
 * **ordinal**: ordinal for the order within the specified conditions, such as provider,symbol... 1 means the first order in the list. negative number will count the order from the end, -1 means the last order
 * **fieldFilters**: specify order fields name to filter the orders. If it is empty, means return all the submitted orders            
 * **fieldValues**: specify order fields value to filter the orders. The sequence must be same as the fieldFilters parameter
 
+monitor order updates 
+            
 `_orderStatistic(attribute,fieldFilters,fieldValues)`
-
-monitor order statistic for those orders match all the specified criteria
-
 * **attribute**: statistic attribute to be returned. blank, means to return all attributes as array
 * **fieldFilters**: specify order fields name to filter the orders. If it is empty, means return all the submitted orders
 * **fieldValues**: specify order fields value to filter the orders. The sequence must be same as the fieldFilters parameter
+
+monitor order statistic for those orders match all the specified criteria
 
 ### Utilities
 `_priceFields()`
