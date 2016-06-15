@@ -23,8 +23,7 @@ There are 4 types functions, order action, order information, price & utilities.
 * **symbol**: counter's symbol string, the counter's tenor will be like USD/INR.1M or USD/INR.20160101
 * **side**: side name, BID or ASK
 
-monitor the specified counter price with the specified side and field, such as BID/ASK. The field should be the one in the return of _priceFields()
-
+subscribe the specified counter price with the specified side and field, such as BID/ASK. The field should be the one in the return of _priceFields(). When it is used in the Excel cell, it will notify the Excel to update the cell with the latest update through RTD 
 
 ### Order Action
 
@@ -41,7 +40,7 @@ monitor the specified counter price with the specified side and field, such as B
 * **tag**: tag the order, so can group them for statistic
 * **closePosition**: (optional) close position flag, needed for options, default is false
 
-submit the order to the specified provider
+submit the order to the specified provider. Return the submitted orderNo or error message
 
 `_replaceOrder(orderID,qty,price,stopPrice)`
 * **orderID**: target order's ID to be replaced
@@ -49,7 +48,7 @@ submit the order to the specified provider
 * **price**: order's new price
 * **stopPrice**: order's new stop price
 
-replace the submitted order with the new qty and price to the specified provider, if the qty is 0, means to withdraw the order
+replace the submitted order with the new qty and price to the specified provider, if the qty is 0, means to withdraw the order. Return the submitted replacement orderNo or error message
            
 `_withdraw(orderNoOrGroupTag)`
 * **orderNoOrGroupTag**: order's ID or group tag. if it is blank, withdraw all queueing orders
@@ -75,14 +74,14 @@ auto monitor the submitted order. If the submitted order is different from the p
 * **fieldFilters**: specify order fields name to filter the orders. If it is empty, means return all the submitted orders            
 * **fieldValues**: specify order fields value to filter the orders. The sequence must be same as the fieldFilters parameter
 
-monitor order updates 
+subscribe the specified order updates. When it is used in the Excel cell, it will notify the Excel to update the cell with the latest update through RTD 
             
 `_orderStatistic(attribute,fieldFilters,fieldValues)`
 * **attribute**: statistic attribute to be returned. blank, means to return all attributes as array
 * **fieldFilters**: specify order fields name to filter the orders. If it is empty, means return all the submitted orders
 * **fieldValues**: specify order fields value to filter the orders. The sequence must be same as the fieldFilters parameter
 
-monitor order statistic for those orders match all the specified criteria
+subscribe the order group statistic for those orders match all the specified criteria. When it used in the Excel cell, it will notify the Excel to update the cell with the latest update through RTD 
 
 ### Utilities
 `_priceFields()`
