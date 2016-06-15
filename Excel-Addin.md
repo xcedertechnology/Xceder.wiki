@@ -37,7 +37,7 @@ submit the order to the specified provider
 * **side**: side name, BUY/SELL
 * **symbol**: counter's symbol string, the counter's tenor will be like USD/INR.1M or USD/INR.20160101            
 * **price**: order's limit price, it is only for limit order
-* **qty**: order's quantity
+* **qty**: order's quantity, it must be positive (>0)
 * **currency**: order's currency
 * **stopPrice**: order's stop price, it is only for the stop order
 * **tradeAccount**: order trading account from the provider, blank means to use the default account
@@ -49,7 +49,7 @@ submit the order to the specified provider
 replace the submitted order with the new qty and price to the specified provider, if the qty is 0, means to withdraw the order
            
 * **orderID**: target order's ID to be replaced
-* **qty**: order's new quantity
+* **qty**: order's new quantity, it must be >= 0. 
 * **price**: order's new price
 * **stopPrice**: order's new stop price
 
@@ -61,7 +61,7 @@ withdraw the specified one or group of orders
  
 `_trade(object[] orderInfo)`
 
-auto monitor the submitted order, if it is different from the parameters provided, replace/withdraw the previous submitted order with the new parameters. when qty or price is 0, will withdraw the order
+auto monitor the submitted order, if it is different from the parameters provided, replace/withdraw the previous submitted order with the new parameters.It uses the sign of qty to decide the order side (BUY/SELL). When the qty is positive (>0), the side is BUY, when the qty is negative, the side is SELL, when qty or price is 0, will withdraw the order. 
 
 * **orderInfo**: specify the order's information as array of [provider,orderType,symbol,limit price,qty,currency,stopPrice,tradeAccount,tag(optional),closePosition(optional)]
 
