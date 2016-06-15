@@ -61,7 +61,7 @@ withdraw the specified one or group of orders
  
 `_trade(object[] orderInfo)`
 
-auto monitor the submitted order, if it is different from the parameters provided, replace/withdraw the previous submitted order with the new parameters.It uses the sign of qty to decide the order side (BUY/SELL). 
+auto monitor the submitted order. If the submitted order is different from the parameters provided, replace/withdraw the previous submitted order with the new parameters.It uses the sign of qty to decide the order side (BUY/SELL). 
 
    _When the qty is positive (>0), the side is BUY_
 
